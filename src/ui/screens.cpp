@@ -213,7 +213,7 @@ bool Screens::handleInput(const Input &in, UserSettings &s, MenuResult &out)
     case SetShape: s.shape = (s.shape + dir + 3) % 3; break;
     case SetNight: s.night = (s.night + dir + 4) % 4; break;
     // O11.5: the language of the whole UI, in place of the battery saver the user asked to drop
-    case SetLanguage: // English, Polish, Spanish, Latin, round
+    case SetLanguage: // English, Polish, Spanish, Latin, Italian, German, French, Portuguese, Dutch, round
         s.language = (s.language + dir + lang::kLanguages) % lang::kLanguages;
         lang::set(s.language);
         break;
@@ -440,7 +440,9 @@ std::string Screens::settingsValue(SettingsItem item, const UserSettings &s) con
     case SetView: return lang::t(s.framing ? lang::Wide : lang::Normal);
     case SetShape: return lang::t(s.shape == 1 ? lang::ShapeNarrow : s.shape == 2 ? lang::ShapePhone : lang::ShapeFull);
     case SetLanguage: {
-        static const char *const names[lang::kLanguages] = {"ENGLISH", "POLSKI", "ESPAÑOL", "LATINA"};
+        static const char *const names[lang::kLanguages] = {"ENGLISH", "POLSKI",   "ESPAÑOL",   "LATINA",
+                                                            "ITALIANO", "DEUTSCH", "FRANÇAIS", "PORTUGUÊS",
+                                                            "NEDERLANDS"};
         return names[std::max(0, std::min(lang::kLanguages - 1, s.language))];
     }
     case SetCharacter: {

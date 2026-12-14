@@ -29,7 +29,10 @@ enum Action : uint16_t {
 // mask a single player has always played with, every keyboard and pad at once - and 1..4 are the platform's own
 // devices in the order the settings screen lists them (arrows, WSAD, joystick port 1, joystick port 2). Nothing else
 // about Input changes, so a one-player game reads device 0 and behaves exactly as before.
-static const int kInputDevices = 5;
+// R36S: 5 and 6 are the two halves of the FIRST pad, so two people can share the console's built-in controls - the
+// left half is the d-pad and the left stick, the right half the right stick and the four face buttons as directions
+// (X up, B down, Y left, A right by their positions). Only gameplay reads them; every menu still reads device 0.
+static const int kInputDevices = 7;
 
 class Input {
 public:
@@ -89,15 +92,17 @@ private:
     uint16_t keysArrows_ = 0, keysWasd_ = 0;
     uint16_t keys_ = 0, pad_ = 0, stick_ = 0, hat_ = 0, rawButtons_ = 0, synthetic_ = 0;
     uint16_t cur_ = 0, prev_ = 0;
-    uint16_t devSet_[kInputDevices] = {0, 0, 0, 0, 0};
-    uint16_t devCur_[kInputDevices] = {0, 0, 0, 0, 0};
-    uint16_t devPrev_[kInputDevices] = {0, 0, 0, 0, 0};
+    uint16_t devSet_[kInputDevices] = {};
+    uint16_t devCur_[kInputDevices] = {};
+    uint16_t devPrev_[kInputDevices] = {};
     std::vector<void *> controllers_; // SDL_GameController *
     std::vector<void *> joysticks_;   // SDL_Joystick *
     // O23: which pad an event came from. SDL identifies a pad by its instance id, and the id is NOT the open
     // order, so the two are kept side by side here: padIds_[slot] is the instance id of pad `slot`.
     std::vector<int32_t> padIds_;
     uint16_t padBtn_[2] = {0, 0}, padStick_[2] = {0, 0}, padHat_[2] = {0, 0}, padRaw_[2] = {0, 0};
+    // the split pad (devices 5 and 6): the d-pad on its own, the right stick, the face buttons read as directions
+    uint16_t padDpad_[2] = {0, 0}, padRStick_[2] = {0, 0}, padFace_[2] = {0, 0};
     int padSlot(int32_t which) const;
 
     std::vector<uint16_t> replay_;

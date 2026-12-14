@@ -73,6 +73,13 @@ def main():
         if not os.path.exists(path):
             sys.exit("missing %s - bake it first (tools/bake_font.py)" % path)
         face = load_fnt(path)
+        # The bake rounds an atlas up to a power-of-two height (a GPU texture wants that); the Amiga reads it as
+        # plain rows, so only the rows a glyph reaches are kept. O26's 36 new letters pushed four atlases over a
+        # power of two, which doubled font640.bhf for nothing.
+        used = max([y + h for _, _, y, _, h, _, _, _ in face["glyphs"]] + [1])
+        if used < face["atlas_h"]:
+            face["pixels"] = face["pixels"][:face["atlas_w"] * used]
+            face["atlas_h"] = used
         faces.append(face)
         print("retro_%-3d  %3d glyphs, atlas %dx%d, line height %d"
               % (size, len(face["glyphs"]), face["atlas_w"], face["atlas_h"], face["line_height"]))

@@ -64,12 +64,24 @@ bool Platform::init(const PlatformConfig &cfg)
     }
     logf("platform: video driver %s", SDL_GetCurrentVideoDriver());
     SDL_DisplayMode mode;
-    if (SDL_GetCurrentDisplayMode(0, &mode) == 0) logf("platform: display %dx%d @%dHz", mode.w, mode.h, mode.refresh_rate);
+    int modeW = 0, modeH = 0;
+    if (SDL_GetCurrentDisplayMode(0, &mode) == 0) {
+        logf("platform: display %dx%d @%dHz", mode.w, mode.h, mode.refresh_rate);
+        modeW = mode.w;
+        modeH = mode.h;
+    }
 
     Uint32 flags = SDL_WINDOW_OPENGL;
     if (cfg.fullscreen) flags |= SDL_WINDOW_FULLSCREEN_DESKTOP;
     if (cfg.hidden) flags |= SDL_WINDOW_HIDDEN;
     int ww = cfg.hidden ? 64 : cfg.width, wh = cfg.hidden ? 64 : cfg.height;
+    // Fullscreen on a console: ask for the panel's own size. The R36S is 640x480, but the R36 Max is 720x720, and the
+    // old KMSDRM SDL of ArkOS reports the drawable as the size the window was CREATED with - a 640x480 picture in a
+    // 720x720 scan-out, with whatever the buffer held above and below it.
+    if (cfg.fullscreen && !cfg.hidden && modeW > 0 && modeH > 0) {
+        ww = modeW;
+        wh = modeH;
+    }
 
     for (int attempt = 0; attempt < 2 && !ctx_; attempt++) {
         bool es = attempt == 0;
@@ -98,6 +110,12 @@ bool Platform::init(const PlatformConfig &cfg)
     }
     SDL_GL_SetSwapInterval(cfg.vsync ? 1 : 0);
     SDL_GL_GetDrawableSize(win_, &w_, &h_);
+    if (cfg.fullscreen && !cfg.hidden && modeW > 0 && modeH > 0 && (w_ != modeW || h_ != modeH)) {
+        // the scan-out is the display mode whatever the drawable claims: draw all of it
+        logf("platform: drawable %dx%d differs from the display %dx%d - using the display", w_, h_, modeW, modeH);
+        w_ = modeW;
+        h_ = modeH;
+    }
     if (cfg.hidden) {
         w_ = cfg.width;
         h_ = cfg.height;

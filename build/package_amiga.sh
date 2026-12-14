@@ -163,7 +163,8 @@ SHADOWS (in the game's settings: SIMPLE or OFF, OFF to begin with)
   frame rate on the test machine - so they start switched off.
 
 LANGUAGES
-  English, Polish, Spanish - and Latin, for fun. Settings -> LANGUAGE.
+  English, Polish, Spanish, Italian, German, French, Portuguese, Dutch -
+  and Latin, for fun. Settings -> LANGUAGE.
   Sound effects and music both go 0-10 (music starts at 2).
 
 MENUS

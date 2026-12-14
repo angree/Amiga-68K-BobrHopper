@@ -71,6 +71,28 @@ static uint16_t buttonAction(int b)
     }
 }
 
+// The split pad's right half: the four face buttons as a second d-pad, by POSITION. SDL names the buttons by the
+// label printed on them, and the R36S mapping (GO-Super Gamepad: a:b1 b:b0 x:b2 y:b3, i.e. east, south, north, west)
+// puts them in the Nintendo diamond - X on top, B at the bottom, Y on the left, A on the right.
+static uint16_t faceDirection(int b)
+{
+    switch (b) {
+    case SDL_CONTROLLER_BUTTON_X: return ActUp;
+    case SDL_CONTROLLER_BUTTON_B: return ActDown;
+    case SDL_CONTROLLER_BUTTON_Y: return ActLeft;
+    case SDL_CONTROLLER_BUTTON_A: return ActRight;
+    default: return 0;
+    }
+}
+
+static const uint16_t kDirections = ActUp | ActDown | ActLeft | ActRight;
+
+// one stick axis into two direction bits, past the dead zone
+static uint16_t axisBits(int v, uint16_t negative, uint16_t positive)
+{
+    return v < -kStickDeadzone ? negative : v > kStickDeadzone ? positive : 0;
+}
+
 void Input::init()
 {
     SDL_GameControllerEventState(SDL_ENABLE);
@@ -150,7 +172,11 @@ void Input::handleEvents(const std::vector<SDL_Event> &events)
         case SDL_CONTROLLERBUTTONDOWN: {
             pad_ |= buttonAction(ev.cbutton.button);
             const int slot = padSlot(ev.cbutton.which);
-            if (slot >= 0) padBtn_[slot] |= buttonAction(ev.cbutton.button);
+            if (slot >= 0) {
+                padBtn_[slot] |= buttonAction(ev.cbutton.button);
+                padDpad_[slot] |= uint16_t(buttonAction(ev.cbutton.button) & kDirections);
+                padFace_[slot] |= faceDirection(ev.cbutton.button);
+            }
             if (logRawButtons)
                 logf("input: pad %d button %s down", slot, SDL_GameControllerGetStringForButton(SDL_GameControllerButton(ev.cbutton.button)));
             break;
@@ -158,7 +184,11 @@ void Input::handleEvents(const std::vector<SDL_Event> &events)
         case SDL_CONTROLLERBUTTONUP: {
             pad_ &= uint16_t(~buttonAction(ev.cbutton.button));
             const int slot = padSlot(ev.cbutton.which);
-            if (slot >= 0) padBtn_[slot] &= uint16_t(~buttonAction(ev.cbutton.button));
+            if (slot >= 0) {
+                padBtn_[slot] &= uint16_t(~buttonAction(ev.cbutton.button));
+                padDpad_[slot] &= uint16_t(~(buttonAction(ev.cbutton.button) & kDirections));
+                padFace_[slot] &= uint16_t(~faceDirection(ev.cbutton.button));
+            }
             break;
         }
         case SDL_CONTROLLERAXISMOTION: {
@@ -186,6 +216,11 @@ void Input::handleEvents(const std::vector<SDL_Event> &events)
                     stick_ |= ActDown;
                     if (slot >= 0) padStick_[slot] |= ActDown;
                 }
+            } else if (slot >= 0 && ev.caxis.axis == SDL_CONTROLLER_AXIS_RIGHTX) {
+                // the right stick drives nothing but the split pad's right half (device 6)
+                padRStick_[slot] = uint16_t((padRStick_[slot] & ~(ActLeft | ActRight)) | axisBits(v, ActLeft, ActRight));
+            } else if (slot >= 0 && ev.caxis.axis == SDL_CONTROLLER_AXIS_RIGHTY) {
+                padRStick_[slot] = uint16_t((padRStick_[slot] & ~(ActUp | ActDown)) | axisBits(v, ActUp, ActDown));
             }
             break;
         }
@@ -234,6 +269,9 @@ void Input::handleEvents(const std::vector<SDL_Event> &events)
     setDevice(2, keysWasd_);
     for (int slot = 0; slot < 2; slot++)
         setDevice(3 + slot, uint16_t(padBtn_[slot] | padStick_[slot] | padHat_[slot] | padRaw_[slot]));
+    // 5 and 6: the first pad split in two halves for two players on one console
+    setDevice(5, uint16_t(padDpad_[0] | padStick_[0] | padHat_[0]));
+    setDevice(6, uint16_t(padRStick_[0] | padFace_[0]));
 }
 
 } // namespace cr

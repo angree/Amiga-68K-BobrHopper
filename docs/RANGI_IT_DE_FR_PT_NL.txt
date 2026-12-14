@@ -1,0 +1,41 @@
+RANGI PO WLOSKU, NIEMIECKU, FRANCUSKU, PORTUGALSKU I NIDERLANDZKU / RANKS IN IT, DE, FR, PT, NL (O26)
+Format jak w RANGI_ES_LA.txt: poziom | Italiano | Deutsch | Francais | Portugues | Nederlands.
+Kazda nazwa znaczy to samo co angielska z RANGI.txt. Portugalski brazylijski. Czcionka nie ma liter ß, Î, Ï ani Œ:
+niemiecki pisze "ss", a slowa sa dobrane tak, zeby tamtych nie potrzebowac. tools/gen_ranks.py czyta ten plik.
+
+1-1 | Dosso Artificiale | Bremsschwelle | Dos-d'Âne | Lombada | Verkeersdrempel
+1-2 | Spuntino per Camion | Snack für Laster | Goûter de Camion | Lanchinho de Caminhão | Vrachtwagenhapje
+1-3 | Abbracciaalberi Professionista | Profi-Baumumarmer | Câlineur d'Arbres Pro | Abraçador de Árvores Pro | Professionele Boomknuffelaar
+1-4 | Pedone per Caso | Fussgänger aus Versehen | Piéton par Hasard | Pedestre Acidental | Toevallige Voetganger
+1-5 | Quasi Investito | Fast Überfahren | Presque Écrasé | Quase Atropelado | Bijna Overreden
+2-1 | Saltapozzanghere | Pfützenspringer | Sauteur de Flaques | Pulador de Poças | Plassenspringer
+2-2 | Surfista di Tronchi in Prova | Baumstamm-Surf-Azubi | Apprenti Surfeur de Troncs | Aprendiz de Surfista de Troncos | Leerling-Stamsurfer
+2-3 | Novellino delle Strisce | Zebrastreifen-Neuling | Bleu du Passage Piéton | Novato da Faixa | Zebrapad-Groentje
+2-4 | Schivaparaurti | Stossstangen-Ausweicher | Esquiveur de Pare-Chocs | Desviador de Para-Choques | Bumperontwijker
+2-5 | Bestiola con un Piano | Tierchen mit Plan | Bestiole avec un Plan | Bichinho com um Plano | Beestje met een Plan
+3-1 | Sussurratore del Traffico | Verkehrsflüsterer | Chuchoteur du Trafic | Encantador do Trânsito | Verkeersfluisteraar
+3-2 | Capitano delle Ninfee | Seerosen-Kapitän | Capitaine des Nénuphars | Capitão dos Nenúfares | Kapitein Waterlelie
+3-3 | Ballerino dei Binari | Gleistänzer | Danseur des Rails | Dançarino dos Trilhos | Raildanser
+3-4 | Ninja del Ciglio | Strassenrand-Ninja | Ninja du Bas-Côté | Ninja do Acostamento | Bermninja
+3-5 | Veterano dei Passaggi | Überquerungs-Veteran | Vétéran des Passages | Veterano das Travessias | Oversteekveteraan
+4-1 | Acrobata dell'Asfalto | Asphalt-Akrobat | Acrobate du Bitume | Acrobata do Asfalto | Asfaltacrobaat
+4-2 | Domatore del Fiume | Flussbändiger | Dompteur de Rivière | Domador do Rio | Rivierentemmer
+4-3 | Provocatore di Treni | Zugärgerer | Taquineur de Trains | Provocador de Trens | Treinenplager
+4-4 | Sergente Muso | Feldwebel Schnauze | Sergent Museau | Sargento Focinho | Sergeant Snuit
+4-5 | Boss della Strada | Boss der Strasse | Patron de la Rue | Chefe da Rua | Baas van de Straat
+5-1 | Eroe dell'Autostrada | Autobahnheld | Héros de l'Autoroute | Herói da Rodovia | Snelwegheld
+5-2 | Capitano Incrocio | Kapitän Kreuzung | Capitaine Carrefour | Capitão Cruzamento | Kapitein Kruispunt
+5-3 | Signore dei Tronchi | Herr der Stämme | Seigneur des Troncs | Senhor dos Troncos | Heer der Boomstammen
+5-4 | Maggiore Caos | Major Chaos | Commandant Chaos | Major Caos | Majoor Chaos
+5-5 | Comandante dei Passaggi | Kommandant der Übergänge | Commandant des Passages | Comandante das Travessias | Commandant der Oversteken
+6-1 | Nervi d'Acciaio | Nerven aus Stahl | Nerfs d'Acier | Nervos de Aço | Stalen Zenuwen
+6-2 | Tempesta con le Zampe | Sturm auf Beinen | Tempête sur Pattes | Tempestade de Patas | Storm op Pootjes
+6-3 | Generale Ingorgo | General Stau | Général Bouchon | General Engarrafamento | Generaal File
+6-4 | Incubo degli Automobilisti | Albtraum der Fahrer | Cauchemar des Conducteurs | Pesadelo dos Motoristas | Nachtmerrie van Chauffeurs
+6-5 | Maestro della Strada | Meister der Strasse | Champion de la Route | Mestre da Estrada | Meester van de Weg
+7-1 | Leggenda della Corsia | Legende der Spur | Légende de la Voie | Lenda da Faixa | Legende van de Rijstrook
+7-2 | Mito dell'Autostrada | Mythos der Autobahn | Mythe de l'Autoroute | Mito da Rodovia | Mythe van de Snelweg
+7-3 | Passo d'Oro | Goldener Schritt | Pas d'Or | Passo de Ouro | Gouden Stap
+7-4 | Attraversatore Supremo | Oberster Überquerer | Traverseur Suprême | Atravessador Supremo | Opperste Oversteker
+7-5 | Colui Che Attraversò | Der, der Rüberkam | Celui Qui a Traversé | Aquele Que Atravessou | Hij Die Overstak
+8-1+| Leggenda Immortale | Unsterbliche Legende | Légende Immortelle | Lenda Imortal | Onsterfelijke Legende

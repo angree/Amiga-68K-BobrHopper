@@ -2,7 +2,8 @@
 
 A native AmigaOS port of **Bobr Hopper**, a hopping game: cross the roads, the rivers and the railway without
 being run over. **Classic** (endless) and **Progression** (levels with a finish line, a career and ranks),
-**one or two players** on one screen, English and Polish, a beaver or a chicken.
+**one or two players** on one screen, nine languages (English, Polish, Spanish, Italian, German, French,
+Portuguese, Dutch and Latin), a beaver or a chicken.
 
 The game logic is shared, line for line, with the author's
 [SF2000 / GB300](https://github.com/angree/sf2000-BobrHopper) and [R36S](https://github.com/angree/R36S-BobrHopper)
