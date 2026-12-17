@@ -1,0 +1,41 @@
+RANGI PO TURECKU, INDONEZYJSKU, SZWEDZKU I CZESKU / RANKS IN TR, ID, SV, CS (O27)
+Format: poziom | Turkce | Bahasa Indonesia | Svenska | Cestina. Kazda nazwa znaczy to samo co angielska z RANGI.txt.
+Turecki jest tu pisany normalnie; tools/gen_ranks.py zamienia go na wielkie litery po turecku (i -> I z kropka,
+dotless i -> I), bo czcionka i tak rysuje wielkie, a nie ma litery dotless i.
+
+1-1 | Hız Tümseği | Polisi Tidur | Farthinder | Zpomalovací Práh
+1-2 | Kamyon Atıştırmalığı | Camilan Truk | Lastbilssnacks | Svačina pro Kamion
+1-3 | Profesyonel Ağaç Sarılıcı | Pemeluk Pohon Profesional | Professionell Trädkramare | Profesionální Objímač Stromů
+1-4 | Kazara Yaya | Pejalan Kaki Kebetulan | Oavsiktlig Fotgängare | Náhodný Chodec
+1-5 | Neredeyse Ezilen | Hampir Tergilas | Nästan Överkörd | Skoro Přejetý
+2-1 | Su Birikintisi Atlayan | Pelompat Genangan | Pölhoppare | Skokan přes Louže
+2-2 | Kütük Sörfçüsü Çırağı | Calon Peselancar Batang Kayu | Stocksurfarlärling | Učeň Surfař na Klády
+2-3 | Yaya Geçidi Çaylağı | Pemula Penyeberangan | Nybörjare på Övergången | Nováček na Přechodu
+2-4 | Tampon Kaçkını | Penghindar Bemper | Stötfångarundvikare | Uhýbač Nárazníků
+2-5 | Planı Olan Hayvancık | Binatang dengan Rencana | Djur med en Plan | Zvířátko s Plánem
+3-1 | Trafik Fısıldayıcısı | Pembisik Lalu Lintas | Trafikviskaren | Zaklínač Dopravy
+3-2 | Nilüfer Kaptanı | Kapten Teratai | Näckroskapten | Kapitán Leknínů
+3-3 | Ray Dansçısı | Penari Rel | Rälsdansare | Tanečník na Kolejích
+3-4 | Yol Kenarı Ninjası | Ninja Pinggir Jalan | Vägrensninja | Ninja z Krajnice
+3-5 | Geçit Gazisi | Veteran Penyeberangan | Övergångsveteran | Veterán Přechodů
+4-1 | Asfalt Akrobatı | Akrobat Aspal | Asfaltsakrobat | Akrobat Asfaltu
+4-2 | Nehir Terbiyecisi | Penakluk Sungai | Flodtämjare | Krotitel Řeky
+4-3 | Tren Kızdırıcı | Penggoda Kereta | Tågretare | Provokatér Vlaků
+4-4 | Burun Çavuş | Sersan Moncong | Sergeant Nos | Seržant Čumák
+4-5 | Sokağın Patronu | Bos Jalanan | Gatans Boss | Šéf Ulice
+5-1 | Otoyol Kahramanı | Pahlawan Jalan Tol | Motorvägshjälte | Hrdina Dálnice
+5-2 | Kavşak Kaptanı | Kapten Persimpangan | Kapten Korsning | Kapitán Křižovatka
+5-3 | Kütüklerin Efendisi | Penguasa Batang Kayu | Stockarnas Herre | Pán Klád
+5-4 | Binbaşı Kargaşa | Mayor Kekacauan | Major Kaos | Major Zmatek
+5-5 | Geçitler Komutanı | Komandan Penyeberangan | Övergångarnas Befälhavare | Velitel Přechodů
+6-1 | Çelik Sinirler | Saraf Baja | Nerver av Stål | Železné Nervy
+6-2 | Bacaklı Fırtına | Badai Berkaki | Storm på Ben | Bouře na Nožkách
+6-3 | General Tıkanıklık | Jenderal Macet | General Kö | Generál Zácpa
+6-4 | Sürücülerin Kabusu | Mimpi Buruk Pengemudi | Förarnas Mardröm | Postrach Řidičů
+6-5 | Yolun Ustası | Ahli Jalanan | Vägens Mästare | Mistr Silnice
+7-1 | Şeridin Efsanesi | Legenda Lajur | Filens Legend | Legenda Pruhu
+7-2 | Otobanın Miti | Mitos Jalan Tol | Motorvägens Myt | Mýtus Dálnice
+7-3 | Altın Adım | Langkah Emas | Gyllene Steg | Zlatý Krok
+7-4 | Yüce Karşıya Geçen | Penyeberang Agung | Den Högste Korsaren | Nejvyšší Přecházeč
+7-5 | Karşıya Geçen | Dia yang Menyeberang | Den Som Gick Över | Ten, Kdo Přešel
+8-1+| Ölümsüz Efsane | Legenda Abadi | Odödlig Legend | Nesmrtelná Legenda
