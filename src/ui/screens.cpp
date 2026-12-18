@@ -443,7 +443,8 @@ std::string Screens::settingsValue(SettingsItem item, const UserSettings &s) con
         static const char *const names[lang::kLanguages] = {"ENGLISH", "POLSKI",   "ESPAÑOL",   "LATINA",
                                                             "ITALIANO", "DEUTSCH", "FRANÇAIS", "PORTUGUÊS",
                                                             "NEDERLANDS", "TÜRKÇE", "INDONESIA",
-                                                            "SVENSKA",  "ČEŠTINA"};
+                                                            "SVENSKA",  "ČEŠTINA",   "FILIPINO", "SUOMI",
+                                                            "MAGYAR"};
         return names[std::max(0, std::min(lang::kLanguages - 1, s.language))];
     }
     case SetCharacter: {

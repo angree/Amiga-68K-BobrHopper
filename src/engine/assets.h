@@ -66,7 +66,9 @@ static const uint16_t kPolishLetters[] = {0x104, 0x106, 0x118, 0x141, 0x143, 0xd
                                           0x130, 0x11e, 0x15e, 0xc5, 0x16e, 0xdd, 0x10c, 0x10e, 0x11a, 0x147, 0x158,
                                           0x160, 0x164, 0x17d,
                                           0x11f, 0x15f, 0xe5, 0x16f, 0xfd, 0x10d, 0x10f, 0x11b, 0x148, 0x159, 0x161,
-                                          0x165, 0x17e};
+                                          0x165, 0x17e,
+                                          // O28 (Hungarian): ŐŰ őű
+                                          0x150, 0x170, 0x151, 0x171};
 static const int kGlyphSlots = 128 + int(sizeof(kPolishLetters) / sizeof(kPolishLetters[0]));
 
 inline int glyphSlot(uint32_t codepoint)

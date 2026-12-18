@@ -25,8 +25,8 @@ enum Str {
 };
 
 // 0 English, 1 Polish, 2 Spanish, 3 Latin, 4 Italian, 5 German, 6 French, 7 Portuguese, 8 Dutch, 9 Turkish,
-// 10 Indonesian, 11 Swedish, 12 Czech
-constexpr int kLanguages = 13;
+// 10 Indonesian, 11 Swedish, 12 Czech, 13 Filipino, 14 Finnish, 15 Hungarian
+constexpr int kLanguages = 16;
 void set(int language);
 int current();
 

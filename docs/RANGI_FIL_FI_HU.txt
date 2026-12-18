@@ -1,0 +1,40 @@
+RANGI PO FILIPINSKU, FINSKU I WEGIERSKU / RANKS IN FIL, FI, HU (O28)
+Format: poziom | Filipino | Suomi | Magyar. Kazda nazwa znaczy to samo co angielska z RANGI.txt.
+tools/gen_ranks.py czyta ten plik.
+
+1-1 | Pampabagal sa Kalsada | Hidastetöyssy | Fekvőrendőr
+1-2 | Meryenda ng Trak | Rekan Välipala | Kamion Uzsonnája
+1-3 | Propesyonal na Yakap-Puno | Ammattipuunhalaaja | Hivatásos Faölelgető
+1-4 | Aksidenteng Naglalakad | Vahinkojalankulkija | Véletlen Gyalogos
+1-5 | Muntik Nang Masagasaan | Melkein Yliajettu | Majdnem Elütött
+2-1 | Lukso sa Putikan | Lätäkköhyppijä | Tócsaugró
+2-2 | Baguhang Surfer ng Troso | Tukkisurffarin Oppipoika | Rönkszörfös Tanonc
+2-3 | Baguhan sa Tawiran | Suojatien Keltanokka | Zebrás Újonc
+2-4 | Iwas-Bumper | Puskurinväistäjä | Lökhárító-Kerülő
+2-5 | Hayop na May Plano | Suunnitelmallinen Otus | Tervvel Bíró Állatka
+3-1 | Tagabulong ng Trapiko | Liikennekuiskaaja | Forgalomsuttogó
+3-2 | Kapitan ng Liryo | Lumpeenlehtikapteeni | Tavirózsa-Kapitány
+3-3 | Mananayaw sa Riles | Kiskotanssija | Síntáncos
+3-4 | Ninja sa Gilid ng Daan | Pientareen Ninja | Útszéli Nindzsa
+3-5 | Beterano ng Tawiran | Ylitysveteraani | Átkelés-Veterán
+4-1 | Akrobat ng Aspalto | Asfalttiakrobaatti | Aszfaltakrobata
+4-2 | Mapagpaamo ng Ilog | Joenkesyttäjä | Folyószelídítő
+4-3 | Manunukso ng Tren | Junankiusaaja | Vonatbosszantó
+4-4 | Sarhentong Nguso | Kersantti Kärsä | Orr Őrmester
+4-5 | Amo ng Kalye | Kadun Pomo | Az Utca Főnöke
+5-1 | Bayani ng Haywey | Moottoritien Sankari | Autópálya-Hős
+5-2 | Kapitan Sangandaan | Kapteeni Risteys | Kereszteződés Kapitány
+5-3 | Panginoon ng mga Troso | Tukkien Herra | A Rönkök Ura
+5-4 | Mayor Gulo | Majuri Sekasorto | Káosz Őrnagy
+5-5 | Komandante ng Tawiran | Ylitysten Komentaja | Átkelők Parancsnoka
+6-1 | Bakal na Nerbiyos | Teräshermot | Acélidegek
+6-2 | Bagyong May Paa | Myrsky Jaloilla | Lábon Járó Vihar
+6-3 | Heneral Trapik | Kenraali Ruuhka | Dugó Tábornok
+6-4 | Bangungot ng mga Drayber | Kuskien Painajainen | Sofőrök Rémálma
+6-5 | Maestro ng Daan | Tien Mestari | Az Út Mestere
+7-1 | Alamat ng Linya | Kaistan Legenda | A Sáv Legendája
+7-2 | Mito ng Haywey | Moottoritien Myytti | Az Autópálya Mítosza
+7-3 | Gintong Hakbang | Kultainen Askel | Arany Lépés
+7-4 | Kataas-taasang Tumatawid | Ylin Ylittäjä | Legfőbb Átkelő
+7-5 | Ang Tumawid | Hän joka Ylitti | Aki Átkelt
+8-1+| Walang-Kamatayang Alamat | Kuolematon Legenda | Halhatatlan Legenda
