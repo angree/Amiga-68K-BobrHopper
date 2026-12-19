@@ -8,6 +8,6 @@
 
 namespace cr {
 
-const char *const kAppVersion = "v033";
+const char *const kAppVersion = "v034";
 
 } // namespace cr

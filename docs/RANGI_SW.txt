@@ -1,0 +1,39 @@
+RANGI W SUAHILI / RANKS IN SWAHILI (O29)
+Format: poziom | Kiswahili. Kazda nazwa znaczy to samo co angielska z RANGI.txt. tools/gen_ranks.py czyta ten plik.
+
+1-1 | Tuta la Barabarani
+1-2 | Kitafunwa cha Lori
+1-3 | Mkumbatia Miti Mtaalamu
+1-4 | Mtembea kwa Miguu kwa Bahati
+1-5 | Karibu Kugongwa
+2-1 | Mrukaji wa Madimbwi
+2-2 | Mwanafunzi wa Magogo
+2-3 | Mgeni wa Kivuko
+2-4 | Mkwepaji wa Bampa
+2-5 | Kiumbe Mwenye Mpango
+3-1 | Mnong'onezaji wa Magari
+3-2 | Nahodha wa Maua ya Maji
+3-3 | Mcheza Densi wa Reli
+3-4 | Ninja wa Kando ya Barabara
+3-5 | Mkongwe wa Vivuko
+4-1 | Sarakasi wa Lami
+4-2 | Mtiishaji wa Mto
+4-3 | Mchokozi wa Treni
+4-4 | Sajenti Pua
+4-5 | Bosi wa Mtaa
+5-1 | Shujaa wa Barabara Kuu
+5-2 | Nahodha Njiapanda
+5-3 | Bwana wa Magogo
+5-4 | Meja Vurugu
+5-5 | Kamanda wa Vivuko
+6-1 | Mishipa ya Chuma
+6-2 | Dhoruba yenye Miguu
+6-3 | Jenerali Foleni
+6-4 | Jinamizi la Madereva
+6-5 | Bingwa wa Barabara
+7-1 | Gwiji wa Njia
+7-2 | Hekaya ya Barabara Kuu
+7-3 | Hatua ya Dhahabu
+7-4 | Mvukaji Mkuu
+7-5 | Yule Aliyevuka
+8-1+| Gwiji Asiyekufa
